@@ -1,0 +1,5 @@
+{
+  "name": "Neon Pac-Chase",
+  "description": "A modern, neon-styled Pac-Man clone with smooth animations, ghost AI, and mobile-friendly controls.",
+  "requestFramePermissions": []
+}
